@@ -1,16 +1,31 @@
-# food_delivery
+# Food Delivery · Flutter UI Project
 
-Second project with Flutter during my educational career.
+An early Flutter food-delivery project focused on a restaurant-style menu and food-ordering interface.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Food and category browsing UI
+- Flutter mobile application structure
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/food-delivery-home.png" alt="Foodak home screen with categories and meals" width="180" />
+  <img src="assets/screenshots/food-delivery-menu.png" alt="Foodak menu and food categories" width="180" />
+  <img src="assets/screenshots/food-delivery-detail.png" alt="Foodak meal details and quantity controls" width="180" />
+  <img src="assets/screenshots/food-delivery-favorites.png" alt="Foodak saved favorite meals" width="180" />
+  <img src="assets/screenshots/food-delivery-profile.png" alt="Foodak customer profile" width="180" />
+</p>
+
+## Run locally
+
+Install Flutter, run `flutter pub get`, then launch with `flutter run`.
+
+## Repository
+
+[View Food-Delivery on GitHub](https://github.com/BaraaAbuAlrob/Food-Delivery)
